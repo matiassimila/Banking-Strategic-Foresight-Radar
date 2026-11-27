@@ -1,0 +1,19 @@
+# Finland Banking & Fintech Strategic Foresight Radar V1
+
+Static GitHub Pages application.
+
+## Publish
+Upload all files in this package to the root of your GitHub Pages repository. Keep `index.html`, `styles.css`, `app.js`, and `radar-data.js` in the same folder.
+
+## Data
+- 48 signals retained: 46 active, 2 candidate
+- 44 URL-audit verified; 4 partially evidenced and visibly marked
+- 9 strategic-domain narratives
+- Trends intentionally left separate and empty in V1
+
+## Files
+- `index.html`: entry page
+- `styles.css`: responsive styling
+- `app.js`: interaction and rendering
+- `radar-data.js`: runtime data
+- `radar-data.json`: readable source dataset
