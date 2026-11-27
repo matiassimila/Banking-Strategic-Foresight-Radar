@@ -26,3 +26,6 @@ All 48 opportunity statements were individually sharpened into concrete use case
 
 ## V1.4
 UI hierarchy simplified to Silos → Signals → Signal detail/evidence. Trends and opportunity fields are removed from the published experience. Patterns remain an optional low-hierarchy note only.
+
+## V1.5 Pilot
+Adds a visible Pilot tab with one enriched Payments signal card (SIG-S3-01), including inline source markers, context, audience perspectives, assessment and watch items.

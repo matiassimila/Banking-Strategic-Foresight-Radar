@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Finland Banking & Fintech Strategic Foresight Radar",
-    "version": "1.4-silo-signal-led",
+    "version": "1.5-pilot-enriched-card",
     "status": "production-v1",
     "signal_count": 48,
     "active_count": 46,
@@ -1137,5 +1137,86 @@
       "url": "https://www.s-pankki.fi/fi/tiedotteet/2026/pankkihuijaukset-siirtyneet-puheluihin-ja-whatsappiin-rikolliset-etsivat-uusia-keinoja-tavoittaa-suomalaiset/"
     }
   ],
-  "trends": []
+  "trends": [],
+  "pilot_analysis": {
+    "signal_id": "SIG-S3-01",
+    "label": "Pilot analysis",
+    "title": "Payment infrastructure becomes increasingly instant and programmable",
+    "shift": "Faster payments → trusted real-time infrastructure → increasingly programmable payment services",
+    "what_is_changing": [
+      {
+        "text": "Instant payments are becoming standard European payment infrastructure. EU rules require payment service providers that offer euro credit transfers to also offer instant credit transfers, alongside requirements covering pricing, verification of payee and sanctions screening.",
+        "sources": [
+          "P1"
+        ]
+      },
+      {
+        "text": "In Finland, instant transfers are already available in almost all euro-denominated payment accounts and key service channels. FIN-FSA finds implementation broadly advanced, while identifying further development needs in customer communication, security limits, payee verification and fraud monitoring.",
+        "sources": [
+          "P2"
+        ]
+      },
+      {
+        "text": "The next development is broader automation. The Eurosystem’s payments strategy identifies standardisation, automation and process integration as priorities for corporate payments and describes conditional payments as a promising area.",
+        "sources": [
+          "P3"
+        ]
+      }
+    ],
+    "contexts": [
+      {
+        "type": "REGULATION",
+        "maturity": "Scaling now",
+        "text": "The EU Instant Payments Regulation is making instant euro transfers a core payment capability. Its requirements cover sending and receiving instant payments, verification of payee, pricing and sanctions screening.",
+        "sources": [
+          "P1"
+        ]
+      },
+      {
+        "type": "FINLAND",
+        "maturity": "Implementation under supervision",
+        "text": "Finnish banks have implemented instant payments broadly. Supervisory attention is focused on safe and consistent operation, particularly customer communication, security limits, payee verification and real-time fraud monitoring.",
+        "sources": [
+          "P2"
+        ]
+      },
+      {
+        "type": "INFRASTRUCTURE",
+        "maturity": "Emerging next",
+        "text": "European payment infrastructure is evolving beyond faster settlement towards greater automation and integration with business processes. Conditional payments are an early example of this development.",
+        "sources": [
+          "P3"
+        ]
+      }
+    ],
+    "why_it_matters": "As instant payments become standard infrastructure, speed alone becomes less differentiating. Strategic value may increasingly move towards capabilities surrounding the transaction: security, automation, reconciliation, treasury integration and eventually conditional execution.",
+    "bank": "The immediate challenge is making real-time payments safe, reliable and easy to use. Beyond regulatory implementation, banks can explore where trusted account infrastructure, customer relationships and transaction data can support differentiated real-time payment services.",
+    "bank_question": "Which capabilities around the payment should the bank own, and which are better provided through partners?",
+    "fintech": "Potential specialist positions include fraud controls, payee verification, payment orchestration, APIs, reconciliation, treasury automation and conditional-payment capabilities.",
+    "fintech_question": "Which problem becomes more valuable to solve when payments operate continuously and integrate more deeply into business processes?",
+    "assessment": "Instant payments are scaling now: regulation and Finnish implementation provide direct evidence. Programmable and conditional payments are emerging: European payments strategy supports the direction, but adoption is less mature. This distinction supports the combined H1–H2 horizon.",
+    "watch": [
+      "Production adoption of conditional payments",
+      "New services built on instant-payment infrastructure",
+      "Payment integration into corporate treasury and operational workflows",
+      "Evolution of fraud controls and supervisory findings as instant-payment volumes grow"
+    ],
+    "sources": [
+      {
+        "id": "P1",
+        "title": "ECB — Instant Payments Regulation",
+        "url": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html"
+      },
+      {
+        "id": "P2",
+        "title": "FIN-FSA — Instant payments are becoming more common in banking services",
+        "url": "https://www.finanssivalvonta.fi/en/publications-and-press-releases/Press-release/2026/instant-payments-are-becoming-more-common-in-banking-services--fin-fsa-recommends-stronger-practices-to-prevent-fraud/"
+      },
+      {
+        "id": "P3",
+        "title": "Eurosystem — Comprehensive payments strategy",
+        "url": "https://www.ecb.europa.eu/press/pubbydate/2026/html/ecb.eurosystemcomprehensivepaymentsstrategy202603.en.html"
+      }
+    ]
+  }
 }
