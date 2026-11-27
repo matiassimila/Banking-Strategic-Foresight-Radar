@@ -17,3 +17,9 @@ Upload all files in this package to the root of your GitHub Pages repository. Ke
 - `app.js`: interaction and rendering
 - `radar-data.js`: runtime data
 - `radar-data.json`: readable source dataset
+
+## V1.2
+Signal cards include an explicit Opportunity field. Opportunity text is analytical interpretation, kept separate from source-backed evidence.
+
+## V1.3
+All 48 opportunity statements were individually sharpened into concrete use cases, propositions or capability opportunities.

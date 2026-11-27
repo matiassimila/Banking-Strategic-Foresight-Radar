@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Finland Banking & Fintech Strategic Foresight Radar",
-    "version": "1.0-github-pages",
+    "version": "1.3-opportunity-sharpening",
     "status": "production-v1",
     "signal_count": 48,
     "active_count": 46,
@@ -79,7 +79,12 @@
           "REF-002"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Customer proposition",
+        "summary": "AI-powered financial guidance embedded in everyday banking, combining personalised recommendations with human escalation.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S1-02",
@@ -98,7 +103,12 @@
           "REF-003"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Customer proposition",
+        "summary": "Proactive financial journeys that anticipate customer needs and trigger timely saving, investing, lending or protection actions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S1-03",
@@ -117,7 +127,12 @@
           "REF-005"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Customer proposition",
+        "summary": "Secure delegation services that let customers authorise AI agents to compare options, prepare decisions and execute bounded financial tasks.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S1-04",
@@ -135,7 +150,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Customer proposition",
+        "summary": "Banking capabilities embedded in commerce, mobility and other non-bank interfaces through APIs, white-label services and partnerships.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S2-01",
@@ -153,7 +173,12 @@
           "REF-007"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "AI-enabled operating model",
+        "summary": "Enterprise AI platforms, governance services and reusable use cases that help Finnish financial institutions scale adoption safely.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S2-02",
@@ -172,7 +197,12 @@
           "REF-004"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "AI-enabled operating model",
+        "summary": "Agentic operating models that automate multi-step service, operations and decision workflows with clear human oversight.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S2-03",
@@ -190,7 +220,12 @@
           "REF-007"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "AI-enabled operating model",
+        "summary": "AI assurance, model-risk controls and compliance tooling for high-risk financial decisions and regulated workflows.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S2-04",
@@ -208,7 +243,12 @@
           "REF-008"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "AI-enabled operating model",
+        "summary": "Advanced AI experimentation environments, optimisation services and quantum-ready capability roadmaps for financial institutions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S3-01",
@@ -227,7 +267,12 @@
           "REF-010"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Payment proposition",
+        "summary": "Real-time and programmable payment products for automated treasury, conditional transactions and event-driven commerce.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S3-02",
@@ -245,7 +290,12 @@
           "REF-010"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Payment proposition",
+        "summary": "Payee-verification services embedded into payment journeys to reduce misdirected payments, impersonation fraud and customer friction.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S3-03",
@@ -264,7 +314,12 @@
           "REF-005"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Payment proposition",
+        "summary": "Agent-ready payment APIs, authentication and transaction controls for autonomous commerce and delegated purchasing.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S3-04",
@@ -283,7 +338,12 @@
           "REF-012"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Payment proposition",
+        "summary": "European payment-resilience solutions, alternative routing and continuity capabilities that reduce dependency and concentration risk.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S4-01",
@@ -301,7 +361,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Ecosystem proposition",
+        "summary": "Open-finance propositions that combine permissioned financial data into advice, lending, savings and business-management services.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S4-02",
@@ -319,7 +384,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Ecosystem proposition",
+        "summary": "Shared consent, identity, liability and API infrastructure that makes open-finance ecosystems scalable and trustworthy.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S4-03",
@@ -338,7 +408,12 @@
           "REF-004"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Ecosystem proposition",
+        "summary": "Machine-readable consent and accountability services that let AI agents access financial data within explicit customer mandates.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S4-04",
@@ -356,7 +431,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Ecosystem proposition",
+        "summary": "Embedded regulated products delivered inside business software and digital platforms through compliant partner infrastructure.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-01",
@@ -374,7 +454,12 @@
           "REF-013"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Compliance, onboarding and monitoring services for newly supervised consumer-credit providers and intermediaries.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-02",
@@ -392,7 +477,12 @@
           "REF-014"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Credit-decision tools that turn Positive Credit Register data into more consistent affordability, risk and customer-support decisions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-03",
@@ -410,7 +500,12 @@
           "REF-007"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Explainable AI credit-scoring capabilities that improve decision quality while supporting fairness, auditability and regulatory review.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-04",
@@ -428,7 +523,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Reusable verified financial-data packages for faster mortgage, consumer-credit and SME lending decisions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-05",
@@ -446,7 +546,12 @@
           "REF-015"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Mobile-first investment journeys with simpler disclosures, guided onboarding and personalised suitability support.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S5-06",
@@ -464,7 +569,12 @@
           "REF-006"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Data-led financial journey",
+        "summary": "Holistic financial-planning services that connect savings, investments and pensions through permissioned open-finance data.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-01",
@@ -482,7 +592,12 @@
           "REF-016"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "Digital-euro integration services, wallet capabilities and payment use cases for banks, merchants and public-sector ecosystems.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-02",
@@ -500,7 +615,12 @@
           "REF-017"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "Connectivity and settlement services linking tokenised markets with central-bank money and regulated financial infrastructure.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-03",
@@ -519,7 +639,12 @@
           "REF-009"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "Tokenised-deposit solutions for programmable treasury, conditional settlement and bank-native digital-money services.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-04",
@@ -538,7 +663,12 @@
           "REF-011"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "Stablecoin-enabled cross-border payment, liquidity and treasury services connected to conventional fiat rails.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-05",
@@ -556,7 +686,12 @@
           "REF-020"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "MiCA compliance, controls and operating-model services for banks and fintechs entering regulated crypto-asset markets.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S6-06",
@@ -574,7 +709,12 @@
           "REF-017"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Digital-money capability",
+        "summary": "End-to-end tokenised-asset services spanning issuance, distribution, settlement, custody and lifecycle administration.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-01",
@@ -592,7 +732,12 @@
           "REF-021"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Technology-dependency intelligence, control monitoring and regulatory reporting for critical ICT providers and financial institutions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-02",
@@ -611,7 +756,12 @@
           "REF-023"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Third-party technology lifecycle platforms covering due diligence, contracting, monitoring, concentration risk and exit planning.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-03",
@@ -629,7 +779,12 @@
           "REF-024"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Shared governed AI platforms that give business teams reusable models, data access, controls and deployment pathways.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-04",
@@ -648,7 +803,12 @@
           "REF-026"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Progressive core-modernisation services that separate capabilities, reduce migration risk and enable faster product change.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-05",
@@ -667,7 +827,12 @@
           "REF-001"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Governed real-time data foundations that support scalable AI, personalisation and operational decision-making.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-06",
@@ -686,7 +851,12 @@
           "REF-021"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Portable cloud architectures, workload-exit planning and resilience services that reduce lock-in and concentration risk.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-07",
@@ -705,7 +875,12 @@
           "REF-028"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Agent-accessible banking services that expose approved workflows and capabilities through secure machine interfaces.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S7-08",
@@ -724,7 +899,12 @@
           "REF-023"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Technology capability",
+        "summary": "Shared banking platforms that let multiple institutions access specialist capabilities without building separate infrastructure.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-01",
@@ -743,7 +923,12 @@
           "REF-030"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "AI-assisted software-delivery services that improve coding, testing, documentation and developer productivity in regulated environments.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-02",
@@ -762,7 +947,12 @@
           "REF-030"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "Engineering copilots that coordinate requirements, architecture, testing, security review and release preparation across the lifecycle.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-03",
@@ -781,7 +971,12 @@
           "REF-028"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "AI-assisted legacy-modernisation factories for code discovery, documentation, refactoring, migration and verification.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-04",
@@ -800,7 +995,12 @@
           "REF-028"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "Verification and control layers for AI-generated software, including testing, traceability, security scanning and approval evidence.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-05",
@@ -819,7 +1019,12 @@
           "REF-028"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "Agentic delivery workflows that execute bounded engineering tasks while preserving review, accountability and rollback controls.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S8-06",
@@ -838,7 +1043,12 @@
           "REF-028"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Engineering productivity",
+        "summary": "Internal developer platforms that orchestrate AI tools, reusable components, policies and deployment workflows.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-01",
@@ -857,7 +1067,12 @@
           "REF-032"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "Continuous resilience testing, incident intelligence and regulatory evidence services for critical financial operations.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-02",
@@ -876,7 +1091,12 @@
           "REF-033"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "Real-time fraud controls combining payee checks, behavioural analytics, intervention and rapid recovery workflows.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-03",
@@ -895,7 +1115,12 @@
           "REF-035"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "AI-enabled cyber-defence services for faster threat detection, investigation and response to increasingly automated attacks.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-04",
@@ -914,7 +1139,12 @@
           "REF-035"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "Impersonation and deepfake defence using stronger identity checks, behavioural signals and customer-warning interventions.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-05",
@@ -933,7 +1163,12 @@
           "REF-036"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "Shared fraud-intelligence networks connecting banks, telecom operators, platforms and authorities for faster prevention and response.",
+        "status": "analytical_interpretation"
+      }
     },
     {
       "signal_id": "SIG-S9-06",
@@ -952,7 +1187,12 @@
           "REF-009"
         ]
       },
-      "trend_ids": []
+      "trend_ids": [],
+      "opportunity": {
+        "type": "Trust and resilience",
+        "summary": "Sovereign and resilient technology options that strengthen European continuity, substitutability and strategic autonomy.",
+        "status": "analytical_interpretation"
+      }
     }
   ],
   "references": [
