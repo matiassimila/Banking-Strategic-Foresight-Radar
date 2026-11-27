@@ -23,3 +23,6 @@ Signal cards include an explicit Opportunity field. Opportunity text is analytic
 
 ## V1.3
 All 48 opportunity statements were individually sharpened into concrete use cases, propositions or capability opportunities.
+
+## V1.4
+UI hierarchy simplified to Silos → Signals → Signal detail/evidence. Trends and opportunity fields are removed from the published experience. Patterns remain an optional low-hierarchy note only.
